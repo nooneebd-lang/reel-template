@@ -1,0 +1,33 @@
+{
+  "name": "রিল টেমপ্লেট",
+  "short_name": "রিল টেমপ্লেট",
+  "description": "দুই ক্লিপ জুড়ে রিল ভিডিও বানানোর টুল",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "bn",
+  "background_color": "#120a2c",
+  "theme_color": "#120a2c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
